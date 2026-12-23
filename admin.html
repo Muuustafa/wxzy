@@ -101,1056 +101,911 @@ const CLASSES = ["L1-GL","L1-IAGE","L1-RI","L1-CS","L1-MM","L2-GL","L2-IAGE","L2
 
 const QUIZ_CONFIG = { questions: [
     {
-        "code": "x = 7\ny = \"3\"\nprint(x + int(y))",
+        "code": "x = \"5\"\ny = 2\nprint(x * y)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "73",
-            "10",
-            "Erreur",
-            "7.3"
+            "55",
+            "7",
+            "TypeError",
+            "10"
         ],
-        "correct": 1,
+        "correct": 0,
         "points": 1,
         "difficulty": "Facile",
-        "category": "Types",
+        "category": "Types et variables",
         "id": 1
     },
     {
-        "code": "a = 4.0\nb = 2\nprint(type(a * b))",
+        "code": "a = 3\nb = a\na = 8\nprint(b)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "<class 'int'>",
-            "<class 'float'>",
-            "<class 'str'>",
-            "Erreur"
+            "11",
+            "NameError",
+            "3",
+            "8"
         ],
-        "correct": 1,
+        "correct": 2,
         "points": 1,
         "difficulty": "Facile",
-        "category": "Types",
+        "category": "Types et variables",
         "id": 2
     },
     {
-        "code": "x = \"100\"\nprint(int(x) // 3)",
+        "code": "print(7 // 2, 7 % 2)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "33",
-            "33.3",
-            "34",
-            "Erreur"
+            "4 1",
+            "3 0",
+            "3.5 1",
+            "3 1"
         ],
-        "correct": 0,
+        "correct": 3,
         "points": 1,
         "difficulty": "Facile",
-        "category": "Types",
+        "category": "Opérateurs",
         "id": 3
     },
     {
-        "code": "print(type((1, 2)))",
+        "code": "print(8 / 2)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "<class 'list'>",
-            "<class 'tuple'>",
-            "<class 'dict'>",
-            "Erreur"
+            "0",
+            "4",
+            "4.5",
+            "4.0"
         ],
-        "correct": 1,
+        "correct": 3,
         "points": 1,
         "difficulty": "Facile",
-        "category": "Types",
+        "category": "Opérateurs",
         "id": 4
     },
     {
-        "code": "x = False\ny = True\nprint(x * y)",
+        "code": "x = 0\nif x:\n    print(\"A\")\nelse:\n    print(\"B\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "FalseTrue",
+            "SyntaxError",
             "0",
-            "1",
-            "Erreur"
+            "A",
+            "B"
         ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Types",
+        "correct": 3,
+        "points": 1,
+        "difficulty": "Facile",
+        "category": "Conditions",
         "id": 5
     },
     {
-        "code": "x = 17\ny = 5\nprint(x % y)",
+        "code": "for i in range(3):\n    print(i, end=\" \")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "3",
-            "2",
-            "0",
-            "Erreur"
+            "0 1 2 3",
+            "1 2 3",
+            "0 1 2",
+            "1 2"
         ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Types",
+        "correct": 2,
+        "points": 1,
+        "difficulty": "Facile",
+        "category": "Boucle for",
         "id": 6
     },
     {
-        "code": "print(bool([]))",
+        "code": "i = 0\nwhile i < 3:\n    i += 1\nprint(i)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "None",
-            "Erreur"
+            "0",
+            "4",
+            "2",
+            "3"
         ],
-        "correct": 1,
+        "correct": 3,
         "points": 1,
         "difficulty": "Facile",
-        "category": "Types",
+        "category": "Boucle while",
         "id": 7
     },
     {
-        "code": "print(bool([0]))",
+        "code": "s = \"Python\"\nprint(s[1])",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "None",
-            "Erreur"
+            "t",
+            "y",
+            "P",
+            "IndexError"
         ],
-        "correct": 0,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Types",
+        "correct": 1,
+        "points": 1,
+        "difficulty": "Facile",
+        "category": "Chaînes",
         "id": 8
     },
     {
-        "code": "x = 4\nprint(str(x) + str(x))",
+        "code": "a = [1, 2, 3]\na.append(4)\nprint(len(a))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "8",
-            "44",
-            "'4''4'",
-            "Erreur"
+            "10",
+            "5",
+            "3",
+            "4"
         ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Types",
+        "correct": 3,
+        "points": 1,
+        "difficulty": "Facile",
+        "category": "Listes",
         "id": 9
     },
     {
-        "code": "a = 10\nb = 3\na, b = b, a + b\nprint(a, b)",
+        "code": "s = \"Dakar\"\nprint(s[0:3])",
         "question": "Quelle est la sortie ?",
         "options": [
-            "3 13",
-            "13 3",
-            "10 3",
-            "Erreur"
+            "Dak",
+            "Daka",
+            "aka",
+            "Da"
         ],
         "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Types",
+        "points": 1,
+        "difficulty": "Facile",
+        "category": "Slicing",
         "id": 10
     },
     {
-        "code": "print(type(10 / 2))",
+        "code": "x = 7.9\nprint(int(x), round(x))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "<class 'int'>",
-            "<class 'float'>",
-            "<class 'str'>",
-            "Erreur"
+            "7.0 8.0",
+            "7 8",
+            "7 7",
+            "8 8"
         ],
         "correct": 1,
         "points": 1.25,
         "difficulty": "Assez Facile",
-        "category": "Types",
+        "category": "Types et variables",
         "id": 11
     },
     {
-        "code": "print(int(7.9))",
+        "code": "print(type(10 / 5).__name__)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "7",
-            "8",
-            "7.9",
-            "Erreur"
+            "float",
+            "double",
+            "str",
+            "int"
         ],
         "correct": 0,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Types",
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Types et variables",
         "id": 12
     },
     {
-        "code": "s = \"WORLD\"\nprint(s.lower())",
+        "code": "print(2 + 3 * 2 ** 2)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "WORLD",
-            "world",
-            "World",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Chaînes",
-        "id": 13
-    },
-    {
-        "code": "s = \"team\"\nprint(s.title())",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "team",
-            "Team",
-            "TEAM",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Chaînes",
-        "id": 14
-    },
-    {
-        "code": "s = \"mississippi\"\nprint(s.count(\"s\"))",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "2",
-            "3",
-            "4",
-            "Erreur"
+            "20",
+            "38",
+            "14",
+            "100"
         ],
         "correct": 2,
         "points": 1.25,
         "difficulty": "Assez Facile",
-        "category": "Chaînes",
+        "category": "Opérateurs",
+        "id": 13
+    },
+    {
+        "code": "n = 10\nif n > 5:\n    print(\"A\", end=\"\")\nif n > 8:\n    print(\"B\", end=\"\")\nelif n > 2:\n    print(\"C\", end=\"\")\nelse:\n    print(\"D\", end=\"\")",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "ABD",
+            "A",
+            "ABC",
+            "AB"
+        ],
+        "correct": 3,
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Conditions",
+        "id": 14
+    },
+    {
+        "code": "s = 0\nfor i in range(1, 5):\n    s += i\nprint(s)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "15",
+            "10",
+            "4",
+            "6"
+        ],
+        "correct": 1,
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Boucle for",
         "id": 15
     },
     {
-        "code": "s = \"   code   \"\nprint(len(s.strip()))",
+        "code": "for i in range(10, 0, -3):\n    print(i, end=\" \")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "4",
-            "6",
-            "10",
-            "Erreur"
+            "7 4 1",
+            "9 6 3 0",
+            "10 7 4 1 -2",
+            "10 7 4 1"
         ],
-        "correct": 0,
+        "correct": 3,
         "points": 1.25,
         "difficulty": "Assez Facile",
-        "category": "Chaînes",
+        "category": "Boucle for",
         "id": 16
     },
     {
-        "code": "s = \"a-b-c-d\"\nprint(s.split(\"-\"))",
+        "code": "n = 20\nc = 0\nwhile n > 1:\n    n //= 2\n    c += 1\nprint(c)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "['a', 'b', 'c', 'd']",
-            "['a-b-c-d']",
-            "Erreur",
-            "None"
+            "10",
+            "3",
+            "4",
+            "5"
         ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Chaînes",
+        "correct": 2,
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Boucle while",
         "id": 17
     },
     {
-        "code": "s = \"*\"\nprint(s.join([\"x\", \"y\", \"z\"]))",
+        "code": "s = \"bonjour\"\nprint(s.upper().count(\"O\"))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "x*y*z",
-            "xyz",
-            "x*y*z*",
-            "Erreur"
+            "1",
+            "2",
+            "0",
+            "3"
         ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
+        "correct": 1,
+        "points": 1.25,
+        "difficulty": "Assez Facile",
         "category": "Chaînes",
         "id": 18
     },
     {
-        "code": "s = \"coding\"\nprint(s.startswith(\"cod\"))",
+        "code": "a = [3, 1, 2]\nb = a.sort()\nprint(b)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "Erreur",
-            "None"
+            "None",
+            "[3, 1, 2]",
+            "[3, 2, 1]",
+            "[1, 2, 3]"
         ],
         "correct": 0,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Chaînes",
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Listes",
         "id": 19
     },
     {
-        "code": "s = \"coding\"\nprint(s.endswith(\"ing\"))",
+        "code": "a = [0, 1, 2, 3, 4, 5]\nprint(a[-2:])",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "Erreur",
-            "None"
+            "[4]",
+            "[0, 1, 2, 3]",
+            "[5, 4]",
+            "[4, 5]"
         ],
-        "correct": 0,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Chaînes",
+        "correct": 3,
+        "points": 1.25,
+        "difficulty": "Assez Facile",
+        "category": "Slicing",
         "id": 20
     },
     {
-        "code": "s = \"banana\"\nprint(s.replace(\"a\", \"o\"))",
+        "code": "a, b = 2, 5\na, b = b, a + b\nprint(a, b)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "banana",
-            "bonono",
-            "bonana",
-            "Erreur"
+            "5 7",
+            "7 5",
+            "2 5",
+            "5 10"
         ],
-        "correct": 1,
+        "correct": 0,
         "points": 1.5,
         "difficulty": "Moyen",
-        "category": "Chaînes",
+        "category": "Types et variables",
         "id": 21
     },
     {
-        "code": "s = \"hi\"\nprint(s * 3)",
+        "code": "print(-7 // 2, -7 % 2)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "hi3",
-            "hihihi",
-            "hi hi hi",
-            "Erreur"
+            "-3 -1",
+            "-4 -1",
+            "-4 1",
+            "-3 1"
         ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Chaînes",
+        "correct": 2,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Opérateurs",
         "id": 22
     },
     {
-        "code": "s = \"Python3\"\nprint(s.isalnum())",
+        "code": "x = 5\nprint(1 < x < 10, x == 5.0, not x > 3 or x == 5)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "Erreur",
-            "None"
+            "True False True",
+            "True True True",
+            "True True False",
+            "False True True"
         ],
-        "correct": 0,
+        "correct": 1,
         "points": 1.5,
         "difficulty": "Moyen",
-        "category": "Chaînes",
+        "category": "Opérateurs",
         "id": 23
     },
     {
-        "code": "s = \"abc\"\nprint(s.isupper())",
+        "code": "x = 15\nif x % 3 == 0:\n    print(\"Fizz\")\nelif x % 5 == 0:\n    print(\"Buzz\")\nelif x % 15 == 0:\n    print(\"FizzBuzz\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "True",
-            "False",
-            "Erreur",
-            "None"
+            "Buzz",
+            "FizzBuzz",
+            "Fizz",
+            "Fizz Buzz FizzBuzz"
         ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Chaînes",
+        "correct": 2,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Conditions",
         "id": 24
     },
     {
-        "code": "s = \"Programming\"\nprint(s[3:7])",
+        "code": "a = \"\"\nb = \"0\"\nif a:\n    print(\"A\")\nelif b:\n    print(\"B\")\nelse:\n    print(\"C\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "gram",
-            "gramm",
-            "ogra",
-            "Erreur"
+            "A",
+            "C",
+            "B",
+            "0"
         ],
-        "correct": 0,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Chaînes",
+        "correct": 2,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Conditions",
         "id": 25
     },
     {
-        "code": "s = \"computer\"\nprint(s.index(\"p\"))",
+        "code": "age = 18\npermis = False\nif age >= 18 and permis:\n    r = \"conduit\"\nelif age >= 18 or permis:\n    r = \"attend\"\nelse:\n    r = \"refus\"\nprint(r)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "2",
-            "3",
-            "4",
-            "Erreur"
+            "attend",
+            "NameError",
+            "refus",
+            "conduit"
         ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Chaînes",
+        "correct": 0,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Conditions",
         "id": 26
     },
     {
-        "code": "s = \" Data Science \"\nprint(s.strip().lower())",
+        "code": "for i in range(5):\n    if i == 2:\n        continue\n    if i == 4:\n        break\n    print(i, end=\" \")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "data science",
-            " data science ",
-            "Data Science",
-            "Erreur"
+            "0 1 3",
+            "0 1 3 4",
+            "0 1",
+            "0 1 2 3"
         ],
         "correct": 0,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Chaînes",
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Boucle for",
         "id": 27
     },
     {
-        "code": "s = \"one:two:three\"\nprint(len(s.split(\":\")))",
+        "code": "s = 0\nfor i in range(5):\n    s = i\nprint(s)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "1",
+            "0",
+            "10",
+            "4",
+            "5"
+        ],
+        "correct": 2,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Boucle for",
+        "id": 28
+    },
+    {
+        "code": "for i in range(3):\n    i = i * 10\nprint(i)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "0",
             "2",
-            "3",
-            "Erreur"
+            "20",
+            "30"
+        ],
+        "correct": 2,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Boucle for",
+        "id": 29
+    },
+    {
+        "code": "i = 5\nwhile i > 0:\n    i -= 2\nprint(i)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "-1",
+            "0",
+            "Boucle infinie",
+            "1"
+        ],
+        "correct": 0,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Boucle while",
+        "id": 30
+    },
+    {
+        "code": "i = 0\ns = 0\nwhile i < 5:\n    i += 1\n    if i == 3:\n        continue\n    s += i\nprint(s)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "9",
+            "12",
+            "7",
+            "15"
+        ],
+        "correct": 1,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Boucle while",
+        "id": 31
+    },
+    {
+        "code": "s = \"python\"\ns.upper()\nprint(s)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "PYTHON",
+            "AttributeError",
+            "python",
+            "Python"
         ],
         "correct": 2,
         "points": 1.5,
         "difficulty": "Moyen",
         "category": "Chaînes",
-        "id": 28
-    },
-    {
-        "code": "l = [1, 2]\nl.extend([3])\nprint(l)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[1, 2, [3]]",
-            "[1, 2, 3]",
-            "Erreur",
-            "None"
-        ],
-        "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Listes",
-        "id": 29
-    },
-    {
-        "code": "l = [4, 2, 9, 1]\nl.sort()\nprint(l)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[4, 2, 9, 1]",
-            "[1, 2, 4, 9]",
-            "[9, 4, 2, 1]",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Listes",
-        "id": 30
-    },
-    {
-        "code": "l = [\"a\", \"b\"]\nl.reverse()\nprint(l)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "['a', 'b']",
-            "['b', 'a']",
-            "Erreur",
-            "None"
-        ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Listes",
-        "id": 31
-    },
-    {
-        "code": "l = [1, 1, 2, 1]\nprint(l.count(1))",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "2",
-            "3",
-            "4",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Listes",
         "id": 32
     },
     {
-        "code": "l = [5, 15, 25]\nprint(l.index(25))",
+        "code": "s = \"a,b,,c\"\nprint(len(s.split(\",\")))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "0",
-            "1",
+            "4",
             "2",
-            "Erreur"
+            "6",
+            "3"
         ],
-        "correct": 2,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Listes",
+        "correct": 0,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Chaînes",
         "id": 33
     },
     {
-        "code": "l = [1] + [2, 3]\nprint(l)",
+        "code": "a = [1, 2]\na.append([3, 4])\nprint(len(a))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[1, 2, 3]",
-            "[1, [2, 3]]",
-            "Erreur",
-            "[3, 3]"
+            "TypeError",
+            "2",
+            "4",
+            "3"
         ],
-        "correct": 0,
+        "correct": 3,
         "points": 1.5,
         "difficulty": "Moyen",
         "category": "Listes",
         "id": 34
     },
     {
-        "code": "l = [4, 8, 2]\nprint(max(l))",
+        "code": "s = \"ABCDEF\"\nprint(s[::-2])",
         "question": "Quelle est la sortie ?",
         "options": [
-            "4",
-            "8",
-            "2",
-            "Erreur"
+            "ACE",
+            "ECA",
+            "FEDCBA",
+            "FDB"
         ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Listes",
+        "correct": 3,
+        "points": 1.5,
+        "difficulty": "Moyen",
+        "category": "Slicing",
         "id": 35
     },
     {
-        "code": "l = [4, 8, 2]\nprint(min(l))",
+        "code": "x = \"3\"\ny = 4\nprint(x * y + str(y), int(x) + y)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "4",
-            "8",
-            "2",
-            "Erreur"
+            "TypeError",
+            "33334 7",
+            "33334 34",
+            "124 7"
         ],
-        "correct": 2,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Listes",
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Types et variables",
         "id": 36
     },
     {
-        "code": "l = [2, 4, 6]\nprint(sum(l))",
+        "code": "x = 0\ny = x or 10\nz = y and \"\"\nprint(y, repr(z))",
         "question": "Quelle est la sortie ?",
         "options": [
-            "10",
-            "12",
-            "6",
-            "Erreur"
+            "0 ''",
+            "True False",
+            "10 10",
+            "10 ''"
         ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Listes",
+        "correct": 3,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Opérateurs",
         "id": 37
     },
     {
-        "code": "l = [10, 20, 30, 40]\nprint(len(l))",
+        "code": "x = 7\nif x > 5:\n    x -= 4\n    if x > 5:\n        print(\"A\")\n    elif x == 3:\n        print(\"B\")\n    else:\n        print(\"C\")\nelse:\n    print(\"D\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "3",
-            "4",
-            "5",
-            "Erreur"
+            "B",
+            "C",
+            "D",
+            "A"
         ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Listes",
+        "correct": 0,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 38
     },
     {
-        "code": "l = [1, 2, 3]\nl[0] = 100\nprint(l)",
+        "code": "a, b, c = 5, 10, 5\nif a == c != b:\n    if not (a > b or c < a):\n        print(\"X\")\n    else:\n        print(\"Y\")\nelse:\n    print(\"Z\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[1, 2, 3]",
-            "[100, 2, 3]",
-            "Erreur",
-            "None"
+            "Y",
+            "X",
+            "Z",
+            "SyntaxError"
         ],
         "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Listes",
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 39
     },
     {
-        "code": "l = []\nl.append('a')\nl.append('b')\nprint(l)",
+        "code": "x = 4\nr = \"A\" if x % 2 else \"B\" if x > 3 else \"C\"\nprint(r)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[]",
-            "['a', 'b']",
-            "['b', 'a']",
-            "Erreur"
+            "C",
+            "SyntaxError",
+            "A",
+            "B"
         ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Listes",
+        "correct": 3,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 40
     },
     {
-        "code": "l = [1, [2], 3]\nprint(len(l))",
+        "code": "n = 0\nif n == False:\n    print(\"un\", end=\" \")\nif n is False:\n    print(\"deux\", end=\" \")\nif not n:\n    print(\"trois\", end=\" \")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "2",
-            "3",
-            "4",
-            "Erreur"
+            "un trois",
+            "un deux trois",
+            "deux trois",
+            "trois"
         ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Listes",
+        "correct": 0,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 41
     },
     {
-        "code": "l = [9, 1, 4]\nl.sort(reverse=True)\nprint(l)",
+        "code": "x = 5\nif x == 3 or 4:\n    print(\"oui\")\nelse:\n    print(\"non\")",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[1, 4, 9]",
-            "[9, 4, 1]",
-            "Erreur",
-            "None"
+            "SyntaxError",
+            "4",
+            "oui",
+            "non"
         ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Listes",
+        "correct": 2,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 42
     },
     {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[1:4])",
+        "code": "note = 14\nm = \"Passable\"\nif note >= 10:\n    m = \"Passable\"\nif note >= 12:\n    m = \"Assez bien\"\nif note >= 14:\n    m = \"Bien\"\nelif note >= 16:\n    m = \"Très bien\"\nelse:\n    m = \"Faible\"\nprint(m)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[20, 30, 40]",
-            "[10, 20, 30]",
-            "[20, 30, 40, 50]",
-            "Erreur"
+            "Assez bien",
+            "Bien",
+            "Faible",
+            "Passable"
         ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Slicing",
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Conditions",
         "id": 43
     },
     {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[:2])",
+        "code": "s = 0\nfor i in range(1, 4):\n    for j in range(i):\n        s += j\nprint(s)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "[10, 20]",
-            "[10, 20, 30]",
-            "[20, 30]",
-            "Erreur"
+            "6",
+            "3",
+            "10",
+            "4"
         ],
-        "correct": 0,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Slicing",
+        "correct": 3,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle for",
         "id": 44
     },
     {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[4:])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[40, 50, 60]",
-            "[50, 60]",
-            "[10, 20, 30, 40]",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Slicing",
-        "id": 45
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[:])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[]",
-            "[10, 20, 30, 40, 50, 60]",
-            "None",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Slicing",
-        "id": 46
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[-3:])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[40, 50, 60]",
-            "[50, 60]",
-            "[10, 20, 30]",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Slicing",
-        "id": 47
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[:-3])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[10, 20, 30]",
-            "[40, 50, 60]",
-            "[10, 20]",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Slicing",
-        "id": 48
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[::3])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[10, 40]",
-            "[10, 30, 50]",
-            "[20, 50]",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Slicing",
-        "id": 49
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[::-1])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[10, 20, 30, 40, 50, 60]",
-            "[60, 50, 40, 30, 20, 10]",
-            "Erreur",
-            "None"
-        ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Slicing",
-        "id": 50
-    },
-    {
-        "code": "l = [10, 20, 30, 40, 50, 60]\nprint(l[0:6:2])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[10, 30, 50]",
-            "[20, 40, 60]",
-            "[10, 20, 30]",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 2,
-        "difficulty": "Difficile",
-        "category": "Slicing",
-        "id": 51
-    },
-    {
-        "code": "l = [1, 2, 3, 4, 5]\nprint(l[-4:-2])",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "[2, 3]",
-            "[1, 2]",
-            "[3, 4]",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 2,
-        "difficulty": "Difficile",
-        "category": "Slicing",
-        "id": 52
-    },
-    {
-        "code": "for i in range(5):\n    print(i, end=\" \")",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "0 1 2 3 4",
-            "1 2 3 4 5",
-            "0 1 2 3 4 5",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Boucle for",
-        "id": 53
-    },
-    {
-        "code": "total = 0\nfor i in range(2, 7):\n    total += i\nprint(total)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "15",
-            "20",
-            "21",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Boucle for",
-        "id": 54
-    },
-    {
-        "code": "for i in range(1, 10, 4):\n    print(i)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "1\n5\n9",
-            "1\n4\n7",
-            "1\n5\n9\n13",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Boucle for",
-        "id": 55
-    },
-    {
-        "code": "l = ['p', 'q']\nfor i, v in enumerate(l):\n    print(i, v)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "0 p\n1 q",
-            "p\nq",
-            "1 p\n2 q",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 2,
-        "difficulty": "Difficile",
-        "category": "Boucle for",
-        "id": 56
-    },
-    {
-        "code": "s = \"xyz\"\nfor c in s:\n    print(c.upper(), end=\"\")",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "xyz",
-            "XYZ",
-            "X Y Z",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Boucle for",
-        "id": 57
-    },
-    {
-        "code": "count = 0\nfor i in range(12):\n    if i % 4 == 0:\n        count += 1\nprint(count)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "2",
-            "3",
-            "4",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Boucle for",
-        "id": 58
-    },
-    {
-        "code": "l = [2, 3, 4]\nfor x in l:\n    print(x + 1, end=\" \")",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "2 3 4",
-            "3 4 5",
-            "1 2 3",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Boucle for",
-        "id": 59
-    },
-    {
-        "code": "for i in range(2):\n    print(\"Hi\")",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "Hi",
-            "Hi\nHi",
-            "Hi\nHi\nHi",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Boucle for",
-        "id": 60
-    },
-    {
-        "code": "words = [\"go\", \"run\", \"jump\"]\nfor w in words:\n    print(len(w), end=\" \")",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "2 3 4",
-            "2 3 3",
-            "go run jump",
-            "Erreur"
-        ],
-        "correct": 0,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Boucle for",
-        "id": 61
-    },
-    {
-        "code": "total = 1\nfor i in range(1, 6):\n    total *= i\nprint(total)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "24",
-            "120",
-            "720",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Boucle for",
-        "id": 62
-    },
-    {
-        "code": "i = 1\nwhile i <= 6:\n    print(i, end=\" \")\n    i += 1",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "1 2 3 4 5",
-            "1 2 3 4 5 6",
-            "0 1 2 3 4 5",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1,
-        "difficulty": "Facile",
-        "category": "Boucle while",
-        "id": 63
-    },
-    {
-        "code": "n = 50\ncount = 0\nwhile n > 0:\n    n = n // 3\n    count += 1\nprint(count)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "3",
-            "4",
-            "5",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 2,
-        "difficulty": "Difficile",
-        "category": "Boucle while",
-        "id": 64
-    },
-    {
-        "code": "i = 0\ns = 0\nwhile i < 6:\n    s += i\n    i += 1\nprint(s)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "10",
-            "15",
-            "21",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.5,
-        "difficulty": "Moyen",
-        "category": "Boucle while",
-        "id": 65
-    },
-    {
-        "code": "x = 60\nwhile x > 1:\n    x -= 15\nprint(x)",
+        "code": "c = 0\nfor i in range(4):\n    for j in range(4):\n        if j == i:\n            break\n        c += 1\nprint(c)",
         "question": "Quelle est la sortie ?",
         "options": [
             "0",
-            "-5",
-            "15",
-            "Erreur"
+            "10",
+            "12",
+            "6"
         ],
-        "correct": 0,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Boucle while",
-        "id": 66
+        "correct": 3,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle for",
+        "id": 45
     },
     {
-        "code": "i = 1\nwhile i < 30:\n    i *= 2\nprint(i)",
+        "code": "for i in range(2, 6):\n    if i % 7 == 0:\n        break\nelse:\n    print(\"fin\", end=\" \")\nprint(i)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "16",
-            "32",
-            "30",
-            "Erreur"
-        ],
-        "correct": 1,
-        "points": 1.75,
-        "difficulty": "Assez Difficile",
-        "category": "Boucle while",
-        "id": 67
-    },
-    {
-        "code": "count = 0\ni = 8\nwhile i >= 0:\n    if i % 2 == 0:\n        count += 1\n    i -= 1\nprint(count)",
-        "question": "Quelle est la sortie ?",
-        "options": [
-            "4",
             "5",
-            "8",
-            "Erreur"
+            "fin",
+            "fin 6",
+            "fin 5"
+        ],
+        "correct": 3,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle for",
+        "id": 46
+    },
+    {
+        "code": "a = [1, 2, 3, 4, 5, 6]\nfor x in a:\n    if x % 2 == 0:\n        a.remove(x)\n    else:\n        a.remove(x)\nprint(a)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "[]",
+            "[2, 4, 6]",
+            "[1, 3, 5]",
+            "IndexError"
         ],
         "correct": 1,
         "points": 2,
         "difficulty": "Difficile",
-        "category": "Boucle while",
-        "id": 68
+        "category": "Boucle for",
+        "id": 47
     },
     {
-        "code": "s = \"\"\ni = 0\nwhile i < 5:\n    s += str(i)\n    i += 1\nprint(s)",
+        "code": "a = [1, 2, 3]\nfor x in a:\n    x = x * 2\nprint(a)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "01234",
-            "012345",
-            "0 1 2 3 4",
-            "Erreur"
+            "[1, 2, 3]",
+            "[1, 2, 6]",
+            "[6, 6, 6]",
+            "[2, 4, 6]"
         ],
         "correct": 0,
-        "points": 1.25,
-        "difficulty": "Assez Facile",
-        "category": "Boucle while",
-        "id": 69
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle for",
+        "id": 48
     },
     {
-        "code": "x = 2\ny = 1\nwhile x < 40:\n    x = x + y\n    y += 1\nprint(x)",
+        "code": "r = \"\"\nfor i, c in enumerate(\"abcd\"):\n    if i % 2:\n        r = c + r\n    else:\n        r = r + c\nprint(r)",
         "question": "Quelle est la sortie ?",
         "options": [
-            "38",
-            "47",
-            "40",
-            "Erreur"
+            "acbd",
+            "dbac",
+            "cabd",
+            "abcd"
+        ],
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle for",
+        "id": 49
+    },
+    {
+        "code": "n = 1234\nr = 0\nwhile n > 0:\n    r = r * 10 + n % 10\n    n //= 10\nprint(r)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "432",
+            "4321",
+            "1234",
+            "10"
         ],
         "correct": 1,
         "points": 2,
         "difficulty": "Difficile",
         "category": "Boucle while",
-        "id": 70
+        "id": 50
+    },
+    {
+        "code": "i = 1\ns = 0\nwhile i < 20:\n    i *= 2\n    if i % 8 == 0:\n        continue\n    s += i\nprint(s)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "62",
+            "14",
+            "6",
+            "30"
+        ],
+        "correct": 2,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle while",
+        "id": 51
+    },
+    {
+        "code": "x = 10\nwhile x > 0:\n    if x % 4 == 0:\n        break\n    x -= 3\nelse:\n    x = 100\nprint(x)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "-2",
+            "4",
+            "100",
+            "1"
+        ],
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle while",
+        "id": 52
+    },
+    {
+        "code": "a, b = 48, 18\nwhile b:\n    a, b = b, a % b\nprint(a)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "18",
+            "6",
+            "0",
+            "12"
+        ],
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle while",
+        "id": 53
+    },
+    {
+        "code": "n = 7\nc = 0\nwhile n != 1:\n    if n % 2 == 0:\n        n //= 2\n    else:\n        n = 3 * n + 1\n    c += 1\nprint(c)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "7",
+            "Boucle infinie",
+            "16",
+            "17"
+        ],
+        "correct": 2,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle while",
+        "id": 54
+    },
+    {
+        "code": "i = 0\nj = 10\nwhile i < j:\n    i += 3\n    j -= 1\nprint(i, j)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "9 7",
+            "9 8",
+            "12 6",
+            "6 8"
+        ],
+        "correct": 0,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Boucle while",
+        "id": 55
+    },
+    {
+        "code": "s = \"Programmation\"\nprint(s.find(\"m\"), s.rfind(\"m\"), s.find(\"z\"))",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "ValueError",
+            "6 6 -1",
+            "6 7 -1",
+            "7 8 -1"
+        ],
+        "correct": 2,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Chaînes",
+        "id": 56
+    },
+    {
+        "code": "a = [1, 2, 3]\nb = a\nc = a[:]\na += [4]\nprint(len(b), len(c))",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "4 3",
+            "3 3",
+            "4 4",
+            "3 4"
+        ],
+        "correct": 0,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Listes",
+        "id": 57
+    },
+    {
+        "code": "a = [[0]] * 3\na[0].append(1)\nprint(a)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "[[0, 1], [0, 1], [0, 1]]",
+            "[[0, 1], [0], [0]]",
+            "[[0], [0], [0], 1]",
+            "[[0, 1, 0, 1, 0, 1]]"
+        ],
+        "correct": 0,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Listes",
+        "id": 58
+    },
+    {
+        "code": "a = [5, 2, 8]\na.insert(-1, 9)\nx = a.pop(1)\nprint(x, a)",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "9 [5, 2, 8]",
+            "2 [5, 9, 8]",
+            "2 [5, 8, 9]",
+            "5 [2, 9, 8]"
+        ],
+        "correct": 1,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Listes",
+        "id": 59
+    },
+    {
+        "code": "a = [0, 1, 2, 3, 4]\na[1:3] = [9]\nprint(a, a[10:])",
+        "question": "Quelle est la sortie ?",
+        "options": [
+            "[0, 9, 9, 3, 4] []",
+            "IndexError",
+            "[0, 9, 3, 4] []",
+            "[0, 9, 2, 3, 4] []"
+        ],
+        "correct": 2,
+        "points": 2,
+        "difficulty": "Difficile",
+        "category": "Slicing",
+        "id": 60
     }
 ] };
+
+// Barème de chaque résultat (les anciens, sans champ "bareme", sont sur 20)
+const bareme = r => Number(r.bareme) || 20;
+const estAdmis = r => parseFloat(r.note) >= bareme(r) / 2;
+const sur10 = r => parseFloat(r.note) * 10 / bareme(r);
 
 const swalTheme = { background:'#131922', color:'#eef2f8', confirmButtonColor:'#4f8cf7', cancelButtonColor:'#232b38' };
 
@@ -1211,8 +1066,8 @@ function AdminDashboard() {
     };
 
     const exportToCSV = () => {
-        const headers = ['Nom','Classe','Note/20','Pourcentage','Bonnes réponses','Total','Points','Max points','Triche','Pénalité','Date'];
-        const rows = results.map(r => [r.etudiant,r.classe,r.note,r.pourcentage+'%',r.correct,r.total,r.points,r.maxPoints,r.tentativesTriche,r.penalite||0,r.dateTest]);
+        const headers = ['Nom','Classe','Note','Barème','Pourcentage','Bonnes réponses','Total','Points','Max points','Triche','Pénalité','Date'];
+        const rows = results.map(r => [r.etudiant,r.classe,r.note,bareme(r),r.pourcentage+'%',r.correct,r.total,r.points,r.maxPoints,r.tentativesTriche,r.penalite||0,r.dateTest]);
         const csv = '\uFEFF' + [headers,...rows].map(row=>row.join(',')).join('\n');
         const blob = new Blob([csv], { type:'text/csv;charset=utf-8;' });
         const url = URL.createObjectURL(blob);
@@ -1239,15 +1094,15 @@ function AdminDashboard() {
     const calculateStats = () => {
         if (results.length === 0) return { total:0, moyenne:0, tauxReussite:0, tentativesTriche:0 };
         const total = results.length;
-        const moyenne = (results.reduce((acc,r) => acc+parseFloat(r.note),0)/total).toFixed(2);
-        const admis = results.filter(r => parseFloat(r.note) >= 10).length;
+        const moyenne = (results.reduce((acc,r) => acc+sur10(r),0)/total).toFixed(2);
+        const admis = results.filter(estAdmis).length;
         const tauxReussite = ((admis/total)*100).toFixed(2);
         const tentativesTriche = results.reduce((acc,r) => acc+(r.tentativesTriche||0),0);
         return { total, moyenne, tauxReussite, tentativesTriche };
     };
 
     const filteredResults = results.filter(r => {
-        const sm = filterStatus==='all'||(filterStatus==='admis'&&parseFloat(r.note)>=10)||(filterStatus==='echec'&&parseFloat(r.note)<10)||(filterStatus==='triche'&&r.tentativesTriche>0);
+        const sm = filterStatus==='all'||(filterStatus==='admis'&&estAdmis(r))||(filterStatus==='echec'&&!estAdmis(r))||(filterStatus==='triche'&&r.tentativesTriche>0);
         const cm = filterClasse==='all'||r.classe===filterClasse;
         return sm && cm;
     });
@@ -1361,7 +1216,7 @@ function AdminDashboard() {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
                         {[
                             {label:'Total étudiants', value:stats.total, icon:'fa-users', color:'var(--py-blue)'},
-                            {label:'Moyenne générale', value:stats.moyenne, icon:'fa-chart-line', color:'var(--ok)'},
+                            {label:'Moyenne générale /10', value:stats.moyenne, icon:'fa-chart-line', color:'var(--ok)'},
                             {label:'Taux de réussite', value:stats.tauxReussite+'%', icon:'fa-percent', color:'var(--purple)'},
                             {label:'Tentatives triche', value:stats.tentativesTriche, icon:'fa-triangle-exclamation', color:'var(--bad)'},
                         ].map((s,i) => (
@@ -1392,15 +1247,15 @@ function AdminDashboard() {
                         <div className="ide-card p-5">
                             <h3 className="font-mono text-xs mb-4" style={{color:'var(--text-dim)'}}><i className="fas fa-trophy mr-2" style={{color:'var(--py-yellow)'}}></i>RÉSULTATS</h3>
                             <div className="space-y-3 font-mono text-sm">
-                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Admis (≥10)</span><span className="font-bold" style={{color:'var(--ok)'}}>{results.filter(r=>parseFloat(r.note)>=10).length}</span></div>
-                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Échec (&lt;10)</span><span className="font-bold" style={{color:'var(--bad)'}}>{results.filter(r=>parseFloat(r.note)<10).length}</span></div>
+                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Admis (≥ moyenne)</span><span className="font-bold" style={{color:'var(--ok)'}}>{results.filter(estAdmis).length}</span></div>
+                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Échec (&lt; moyenne)</span><span className="font-bold" style={{color:'var(--bad)'}}>{results.filter(r=>!estAdmis(r)).length}</span></div>
                             </div>
                         </div>
                         <div className="ide-card p-5">
                             <h3 className="font-mono text-xs mb-4" style={{color:'var(--text-dim)'}}><i className="fas fa-star mr-2" style={{color:'var(--purple)'}}></i>PERFORMANCES</h3>
                             <div className="space-y-3 font-mono text-sm">
-                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Note max</span><span className="font-bold" style={{color:'var(--ok)'}}>{results.length>0?Math.max(...results.map(r=>parseFloat(r.note))).toFixed(2):'0'}/20</span></div>
-                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Note min</span><span className="font-bold" style={{color:'var(--bad)'}}>{results.length>0?Math.min(...results.map(r=>parseFloat(r.note))).toFixed(2):'0'}/20</span></div>
+                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Note max</span><span className="font-bold" style={{color:'var(--ok)'}}>{results.length>0?Math.max(...results.map(sur10)).toFixed(2):'0'}/10</span></div>
+                                <div className="flex justify-between items-center"><span style={{color:'var(--text-mid)'}}>Note min</span><span className="font-bold" style={{color:'var(--bad)'}}>{results.length>0?Math.min(...results.map(sur10)).toFixed(2):'0'}/10</span></div>
                             </div>
                         </div>
                     </div>
@@ -1420,7 +1275,7 @@ function AdminDashboard() {
                                             <div><p className="font-semibold text-sm" style={{color:'var(--text-hi)'}}>{s.etudiant}</p><p className="font-mono text-[11px]" style={{color:'var(--text-dim)'}}>{s.classe}</p></div>
                                         </div>
                                         <div className="flex justify-between font-mono text-xs">
-                                            <span style={{color:'var(--text-dim)'}}>Q {s.currentQuestion}/70</span>
+                                            <span style={{color:'var(--text-dim)'}}>Q {s.currentQuestion}/60</span>
                                             {s.tabSwitches>0&&<span className="chip" style={{color:'var(--bad)',borderColor:'#7a2b2b',background:'rgba(255,107,107,.1)'}}>{s.tabSwitches} ⚠</span>}
                                         </div>
                                     </div>
@@ -1482,7 +1337,7 @@ function AdminDashboard() {
                                                 </td>
                                                 <td><span className="chip" style={{color:'var(--py-blue)',borderColor:'var(--py-blue-dim)',background:'rgba(79,140,247,.1)'}}>{result.classe}</span></td>
                                                 <td>
-                                                    <div className="font-display text-lg font-bold" style={{color: parseFloat(result.note)>=10?'var(--ok)':'var(--bad)'}}>{result.note}/20</div>
+                                                    <div className="font-display text-lg font-bold" style={{color: estAdmis(result)?'var(--ok)':'var(--bad)'}}>{result.note}/{bareme(result)}</div>
                                                     <div className="font-mono text-[11px]" style={{color:'var(--text-dim)'}}>{result.correct}/{result.total} bonnes</div>
                                                 </td>
                                                 <td>
@@ -1528,9 +1383,9 @@ function AdminDashboard() {
                         </div>
                         <div className="p-5 md:p-7 overflow-y-auto">
                             <div className="text-center mb-7">
-                                <div className="inline-flex items-baseline justify-center gap-1 rounded-2xl px-8 py-5" style={{background: parseFloat(selectedStudent.note)>=10 ? 'rgba(87,211,140,.12)' : 'rgba(255,107,107,.12)', border: `1px solid ${parseFloat(selectedStudent.note)>=10?'#245c3c':'#7a2b2b'}`}}>
-                                    <span className="font-display text-5xl md:text-6xl font-bold" style={{color: parseFloat(selectedStudent.note)>=10?'var(--ok)':'var(--bad)'}}>{selectedStudent.note}</span>
-                                    <span className="text-2xl" style={{color:'var(--text-dim)'}}>/20</span>
+                                <div className="inline-flex items-baseline justify-center gap-1 rounded-2xl px-8 py-5" style={{background: estAdmis(selectedStudent) ? 'rgba(87,211,140,.12)' : 'rgba(255,107,107,.12)', border: `1px solid ${estAdmis(selectedStudent)?'#245c3c':'#7a2b2b'}`}}>
+                                    <span className="font-display text-5xl md:text-6xl font-bold" style={{color: estAdmis(selectedStudent)?'var(--ok)':'var(--bad)'}}>{selectedStudent.note}</span>
+                                    <span className="text-2xl" style={{color:'var(--text-dim)'}}>/{bareme(selectedStudent)}</span>
                                 </div>
                                 <p className="font-mono text-sm mt-3" style={{color:'var(--text-mid)'}}>{selectedStudent.correct} / {selectedStudent.total} réponses correctes</p>
                             </div>
@@ -1593,7 +1448,7 @@ function AdminDashboard() {
                                     <i className={`fas ${showDetailedAnswers?'fa-eye-slash':'fa-list-check'}`}></i>{showDetailedAnswers?'Masquer':'Voir'} les détails
                                 </button>
                                 <button onClick={() => {
-                                    const rpt = `=== RAPPORT DÉTAILLÉ ===\n\nÉtudiant: ${selectedStudent.etudiant}\nClasse: ${selectedStudent.classe}\nNote: ${selectedStudent.note}/20\nRéussite: ${selectedStudent.pourcentage}%\nRéponses correctes: ${selectedStudent.correct}/${selectedStudent.total}\nDurée: ${selectedStudent.duree}\nTentatives triche: ${selectedStudent.tentativesTriche}\nDate: ${selectedStudent.dateTest}`;
+                                    const rpt = `=== RAPPORT DÉTAILLÉ ===\n\nÉtudiant: ${selectedStudent.etudiant}\nClasse: ${selectedStudent.classe}\nNote: ${selectedStudent.note}/${bareme(selectedStudent)}\nRéussite: ${selectedStudent.pourcentage}%\nRéponses correctes: ${selectedStudent.correct}/${selectedStudent.total}\nDurée: ${selectedStudent.duree}\nTentatives triche: ${selectedStudent.tentativesTriche}\nDate: ${selectedStudent.dateTest}`;
                                     const blob = new Blob([rpt], {type:'text/plain;charset=utf-8;'});
                                     const a = document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`rapport_${selectedStudent.etudiant.replace(/\s+/g,'_')}.txt`; a.click();
                                 }} className="btn-ghost flex-1 py-3.5 rounded-lg text-sm flex items-center justify-center gap-2">
